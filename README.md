@@ -3,7 +3,7 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💡 <em>✏️ I'm a passionate developer interested in full-stack development, AI, machine learning, and cybersecurity. I enjoy solving real-world problems, building practical applications, and exploring emerging technologies. I'm always learning, experimenting, and looking for opportunities to collaborate on meaningful projects.</em>
+- <em>✏️ I'm a passionate developer interested in full-stack development, AI, machine learning, and cybersecurity. I enjoy solving real-world problems, building practical applications, and exploring emerging technologies. I'm always learning, experimenting, and looking for opportunities to collaborate on meaningful projects.</em>
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
