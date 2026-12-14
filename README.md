@@ -1,42 +1,64 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Rishi</h1>
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
-📌 About Me
-💡 <em>✏️ A sentence about you and what you do.</em>
-📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=rishi2378"><img src="https://www.gitskins.com/api/section/stats?username=rishi2378&theme=github-dark&mode=dark" alt="rishi2378's GitHub Stats" width="49%" /></a>
-  <img src="https://streak-stats.demolab.com/?user=rishi2378&theme=nightowl&hide_border=true&cache_seconds=86400" alt="rishi2378's GitHub Streak" width="49%" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=rishi2378&theme=github-dark&mode=dark" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=rishi2378&theme=github-dark&mode=dark" alt="rishi2378's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=rishi2378&theme=github-dark&mode=dark" alt="rishi2378's Activity Graph" />
-</p>
-🛠️ Languages & Tools
-> ## Programming Languages
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
-> ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
-🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=rishi2378&theme=github-dark&mode=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=rishi2378&theme=github-dark&mode=dark" />
-  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=rishi2378&theme=github-dark&mode=dark" />
-</picture>
 <div align="center">
-  <!---->
+
+<img src="https://avatars.githubusercontent.com/u/144314342?s=200" width="100" alt="Rishi" />
+
+# Hey, I'm Rishi 👋
+
+**Web development · Machine learning · Application security**
+
+I build tools to help people meet deadlines and explore how machine learning can spot suspicious SQL queries.
+
+[![GitHub](https://img.shields.io/badge/GitHub-Rishi2378-161b22?style=for-the-badge&logo=github)](https://github.com/Rishi2378)
+[![Followers](https://img.shields.io/github/followers/Rishi2378?style=for-the-badge&color=0e7490&labelColor=161b22)](https://github.com/Rishi2378?tab=followers)
+[![Stars](https://img.shields.io/github/stars/Rishi2378?style=for-the-badge&color=7c3aed&labelColor=161b22)](https://github.com/Rishi2378?tab=repositories)
+
 </div>
-<p align="center"><sub>rishi2378 · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=rishi2378">GitSkins</a></sub></p>
+
+## Building in public
+
+Two questions drive my work. How can a task manager make the next deadline easier to see? How can a security tool tell a risky query from an ordinary one?
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### [Svayamprahari](https://github.com/Rishi2378/Svayamprahari-An-Agentic-Powered-SQL-Injection-Detection-and-Prevention-using-Ensemble-Learnings)
+
+I’m exploring how AI agents and ensemble learning can work together to detect and prevent SQL injection.
+
+`JavaScript` · `Application security`
+
+</td>
+<td width="50%" valign="top">
+
+### [Work On Time](https://github.com/Rishi2378/Work-On-Time)
+
+A task management app I built to help people keep track of what’s due and finish their work on time.
+
+`TypeScript` · `Productivity`
+
+</td>
+</tr>
+</table>
+
+## Selected work
+
+| Project | What I explored |
+| --- | --- |
+| [Mental Health Early Warning System](https://github.com/Rishi2378/AI-Based-Mental-Health-Early-Warning-System) | How AI might help flag early signs of mental health concerns |
+| [School Management System](https://github.com/Rishi2378/School-Management-System-Project) | Building school administration software in Python |
+| [Coding Practice](https://github.com/Rishi2378/Coding-Practice-Programs) | Small programs for practicing programming fundamentals |
+
+## Languages & tools
+
+![JavaScript, TypeScript, Python, Java, HTML, CSS, React, Node.js, PostgreSQL and Git](https://skillicons.dev/icons?i=js,ts,py,java,html,css,react,nodejs,postgres,git&perline=5)
+
+## GitHub activity
+
+[![Rishi's contribution calendar](https://ghchart.rshah.org/0891b2/Rishi2378)](https://github.com/Rishi2378#year-list-container)
+
+## Let's build together
+
+Have an idea for a better deadline view in Work On Time? [Open an issue](https://github.com/Rishi2378/Work-On-Time/issues) and tell me what you’d want to see first.
+
+[Browse all my repositories →](https://github.com/Rishi2378?tab=repositories)
